@@ -1,0 +1,108 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-size: 17px;
+  font-family: system-ui;
+  text-rendering: optimizeLegibility;
+  line-height: 1.7;
+}
+
+body {
+  color: #212121;
+  background: #F7F6F2;
+  margin: auto;
+  padding: 1em;
+  max-width: 45em;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 1em;
+  margin: 1em 0;
+}
+
+h1::before,
+h2::before,
+h3::before,
+h4::before,
+h5::before,
+h6::before {
+  color: #8C8C8C;
+  font-weight: normal;
+}
+
+h1::before { content: '# '; }
+h2::before { content: '## '; }
+h3::before { content: '### '; }
+h4::before { content: '#### '; }
+h5::before { content: '##### '; }
+h6::before { content: '###### '; }
+
+a {
+  color: inherit;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+pre {
+  padding: 8px;
+  overflow: auto;
+  font-family: monospace;
+}
+
+pre,
+code,
+button {
+  color: #F7F6F2;
+  background: #212121;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border: 1px solid #212121;
+  padding: 8px;
+}
+
+input,
+button,
+select,
+textarea {
+  outline: none;
+  padding: 2px 8px;
+  border: 1px solid #212121;
+}
+
+main,
+section {
+  margin: 1em 0;
+}
+
+header nav,
+footer div {
+  gap: 3px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+nav,
+header span,
+footer span {
+  color: #8C8C8C;
+}

@@ -1,0 +1,13 @@
+---
+const { rss } = Astro.props;
+const year = new Date().getFullYear();
+---
+<footer>
+  <span>&copy; {year} mi.astro · All rights reserved. </span>
+  <div>
+    <a aria-label="Link to: GitHub" href="">GitHub</a> /
+    <a aria-label="Link to: Reddit" href="">Reddit</a> /
+    <a aria-label="Link to: Mail" href="">Mail</a> /
+    <a aria-label="Link to: X" href="">X</a>
+  </div>
+</footer>
